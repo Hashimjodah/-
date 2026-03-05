@@ -675,8 +675,8 @@ function App() {
       <nav className="sticky top-0 z-50 w-full backdrop-blur-md bg-[rgba(var(--color-background-base-rgb),0.8)] border-b border-[rgba(var(--color-text-base-rgb),0.1)]">
         <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-center lg:justify-between">
             <div className="flex items-center gap-3 cursor-pointer overflow-hidden" onClick={() => window.scrollTo(0,0)}>
-                <img src={LOGO_IMAGE_URL} alt="Jenta Logo" className="h-10 w-auto transition-all flex-shrink-0"/>
-                <span className="text-lg sm:text-xl font-bold text-[var(--color-accent)] tracking-tight whitespace-nowrap">Jenta Design tool</span>
+                <img src={LOGO_IMAGE_URL} alt="Ghrafy Logo" className="h-10 w-auto transition-all flex-shrink-0"/>
+                <span className="text-lg sm:text-xl font-bold text-[var(--color-accent)] tracking-tight whitespace-nowrap">Ghrafy Design Tool</span>
             </div>
             <div className="hidden lg:flex items-center gap-1 overflow-x-auto">
                 <NavItem label="Creator Studio" targetView="creator_studio" />
